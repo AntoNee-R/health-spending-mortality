@@ -34,5 +34,5 @@ analysis_year <- 2019
 
 Across countries, how is health expenditure per capita associated with under-5 mortality, adjusting for national income and education? Then: are Australia and China above or below what the model predicts?
 
-This is a cross-sectional, ecological analysis. It describes associations between countries and does not show that spending causes lower mortality (see Limitations).
+This is a cross-sectional, ecological analysis. It describes associations between countries and does not show that spending causes lower mortality.
 
